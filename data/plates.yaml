@@ -1,0 +1,6 @@
+# Paths are relative to the yolov7/ folder (training is launched from there)
+train: ../data/plates/images/train
+val:   ../data/plates/images/val
+test:  ../data/plates/images/test
+nc: 1
+names: ['license_plate']

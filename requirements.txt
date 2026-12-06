@@ -1,0 +1,15 @@
+torch>=1.13
+torchvision
+opencv-python
+numpy
+easyocr
+pyyaml
+tqdm
+scipy
+matplotlib
+pandas
+seaborn
+requests
+pytest
+onnx
+onnxsim
